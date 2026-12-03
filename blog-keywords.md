@@ -15,41 +15,42 @@ Keyword pool for the weekly Journal post. Same pattern as `themes.md`: pick from
 
 ## Unused
 
-- "numbered and signed prints" — feature: THRESHOLD
-- "machine generated art" — feature: TRANSFORMER
-- "science art prints" — feature: NEUTRINO
-- "physics wall art" — feature: PENDULUM
-- "space art prints" — feature: NEBULA
-- "astronomy posters" — feature: TELESCOPE
-- "eclipse art prints" — feature: OCCULTATION
-- "black hole poster" — feature: WORMHOLE
-- "light wave art" — feature: DIFFRACTION
-- "minimalist wall art" — feature: CONTOUR
-- "abstract art prints" — feature: ABSORPTION
-- "geometry wall art" — feature: RADIUS
-- "spiral art print" — feature: HELIX
-- "wall art for the living room" — feature: LIGHT
-- "office wall art" — feature: CARRIER
-- "ai art vs human art" — feature: LATENT
-- "generative art prints" — feature: TRANSIENT
-- "algorithmic art" — feature: HELIX
-- "vintage ai art" — feature: ECHO
-- "open edition vs limited edition" — feature: PACKET
-- "certificate of authenticity art print" — feature: ENGRAM
-- "how to hang art prints" — feature: TELESCOPE
-- "matte poster finish" — feature: SUBSTRATE
-- "wall art for small spaces" — feature: CONTOUR
-- "art prints for the bedroom" — feature: RESERVOIR
-- "collecting digital art" — feature: ENGRAM
-- "art as an investment" — feature: THRESHOLD
-- "where to buy ai art online" — feature: NEBULA
-- "ai art marketplace" — feature: TRANSIENT
-- "wave interference art" — feature: INTERFEROMETER
-- "shadow art prints" — feature: PENUMBRA
-- "modern minimal posters" — feature: RADIUS
-- "circuit board art" — feature: PACKET
+1. "numbered and signed prints" — feature: THRESHOLD
+2. "machine generated art" — feature: TRANSFORMER
+3. "science art prints" — feature: NEUTRINO
+4. "space art prints" — feature: NEBULA
+5. "astronomy posters" — feature: TELESCOPE
+6. "eclipse art prints" — feature: OCCULTATION
+7. "black hole poster" — feature: WORMHOLE
+8. "light wave art" — feature: DIFFRACTION
+9. "minimalist wall art" — feature: CONTOUR
+10. "abstract art prints" — feature: ABSORPTION
+11. "geometry wall art" — feature: RADIUS
+12. "spiral art print" — feature: HELIX
+13. "wall art for the living room" — feature: LIGHT
+14. "office wall art" — feature: CARRIER
+15. "ai art vs human art" — feature: LATENT
+16. "generative art prints" — feature: TRANSIENT
+17. "algorithmic art" — feature: HELIX
+18. "vintage ai art" — feature: ECHO
+19. "open edition vs limited edition" — feature: PACKET
+20. "certificate of authenticity art print" — feature: ENGRAM
+21. "how to hang art prints" — feature: TELESCOPE
+22. "matte poster finish" — feature: SUBSTRATE
+23. "wall art for small spaces" — feature: CONTOUR
+24. "art prints for the bedroom" — feature: RESERVOIR
+25. "collecting digital art" — feature: ENGRAM
+26. "art as an investment" — feature: THRESHOLD
+27. "where to buy ai art online" — feature: NEBULA
+28. "ai art marketplace" — feature: TRANSIENT
+29. "wave interference art" — feature: INTERFEROMETER
+30. "shadow art prints" — feature: PENUMBRA
+31. "modern minimal posters" — feature: RADIUS
+32. "circuit board art" — feature: PACKET
 
 ## Used
+
+- "physics wall art" — 2026-12-03 — NW 51d798de55d8d5a9 (blueprint 100) — PENDULUM + DIFFRACTION — /blogs/journal/physics-wall-art-what-it-is-how-to-choose-it-and-where-it-belongs
 
 - "gift ideas for art lovers" — 2026-11-26 — NW 2ed7fc691b24adb8 (blueprint 90) — ENGRAM + THRESHOLD — /blogs/journal/gift-ideas-for-art-lovers-an-honest-guide-from-inside-the-shop
 
