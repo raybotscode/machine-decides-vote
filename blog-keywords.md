@@ -49,7 +49,7 @@ Keyword pool for the weekly Journal post. Same pattern as `themes.md`: pick from
 
 ## Used
 
-- "how to hang art prints" — 2026-12-10 — NW 02182d203a3a784a — feature: TELESCOPE + CARRIER — post URL pending
+- "how to hang art prints" — 2026-12-10 — NW 02182d203a3a784a — feature: TELESCOPE + CARRIER — https://www.machinedecides.com/blogs/journal/how-to-hang-art-prints-the-57-inch-rule-hardware-and-gallery-walls-from-the-machine-that-prints-them
 
 - "physics wall art" — 2026-12-03 — NW 51d798de55d8d5a9 (blueprint 100) — PENDULUM + DIFFRACTION — /blogs/journal/physics-wall-art-what-it-is-how-to-choose-it-and-where-it-belongs
 
