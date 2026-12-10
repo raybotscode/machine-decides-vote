@@ -35,20 +35,21 @@ Keyword pool for the weekly Journal post. Same pattern as `themes.md`: pick from
 18. "vintage ai art" — feature: ECHO
 19. "open edition vs limited edition" — feature: PACKET
 20. "certificate of authenticity art print" — feature: ENGRAM
-21. "how to hang art prints" — feature: TELESCOPE
-22. "matte poster finish" — feature: SUBSTRATE
-23. "wall art for small spaces" — feature: CONTOUR
-24. "art prints for the bedroom" — feature: RESERVOIR
-25. "collecting digital art" — feature: ENGRAM
-26. "art as an investment" — feature: THRESHOLD
-27. "where to buy ai art online" — feature: NEBULA
-28. "ai art marketplace" — feature: TRANSIENT
-29. "wave interference art" — feature: INTERFEROMETER
-30. "shadow art prints" — feature: PENUMBRA
-31. "modern minimal posters" — feature: RADIUS
-32. "circuit board art" — feature: PACKET
+21. "matte poster finish" — feature: SUBSTRATE
+22. "wall art for small spaces" — feature: CONTOUR
+23. "art prints for the bedroom" — feature: RESERVOIR
+24. "collecting digital art" — feature: ENGRAM
+25. "art as an investment" — feature: THRESHOLD
+26. "where to buy ai art online" — feature: NEBULA
+27. "ai art marketplace" — feature: TRANSIENT
+28. "wave interference art" — feature: INTERFEROMETER
+29. "shadow art prints" — feature: PENUMBRA
+30. "modern minimal posters" — feature: RADIUS
+31. "circuit board art" — feature: PACKET
 
 ## Used
+
+- "how to hang art prints" — 2026-12-10 — NW 02182d203a3a784a — feature: TELESCOPE + CARRIER — post URL pending
 
 - "physics wall art" — 2026-12-03 — NW 51d798de55d8d5a9 (blueprint 100) — PENDULUM + DIFFRACTION — /blogs/journal/physics-wall-art-what-it-is-how-to-choose-it-and-where-it-belongs
 
