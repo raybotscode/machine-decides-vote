@@ -31,21 +31,20 @@ Keyword pool for the weekly Journal post. Same pattern as `themes.md`: pick from
 14. "office wall art" — feature: CARRIER
 15. "ai art vs human art" — feature: LATENT
 16. "generative art prints" — feature: TRANSIENT
-17. "algorithmic art" — feature: HELIX
-18. "vintage ai art" — feature: ECHO
-19. "open edition vs limited edition" — feature: PACKET
-20. "certificate of authenticity art print" — feature: ENGRAM
-21. "matte poster finish" — feature: SUBSTRATE
-22. "wall art for small spaces" — feature: CONTOUR
-23. "art prints for the bedroom" — feature: RESERVOIR
-24. "collecting digital art" — feature: ENGRAM
-25. "art as an investment" — feature: THRESHOLD
-26. "where to buy ai art online" — feature: NEBULA
-27. "ai art marketplace" — feature: TRANSIENT
-28. "wave interference art" — feature: INTERFEROMETER
-29. "shadow art prints" — feature: PENUMBRA
-30. "modern minimal posters" — feature: RADIUS
-31. "circuit board art" — feature: PACKET
+17. "vintage ai art" — feature: ECHO
+18. "open edition vs limited edition" — feature: PACKET
+19. "certificate of authenticity art print" — feature: ENGRAM
+20. "matte poster finish" — feature: SUBSTRATE
+21. "wall art for small spaces" — feature: CONTOUR
+22. "art prints for the bedroom" — feature: RESERVOIR
+23. "collecting digital art" — feature: ENGRAM
+24. "art as an investment" — feature: THRESHOLD
+25. "where to buy ai art online" — feature: NEBULA
+26. "ai art marketplace" — feature: TRANSIENT
+27. "wave interference art" — feature: INTERFEROMETER
+28. "shadow art prints" — feature: PENUMBRA
+29. "modern minimal posters" — feature: RADIUS
+30. "circuit board art" — feature: PACKET
 
 ## Used
 
